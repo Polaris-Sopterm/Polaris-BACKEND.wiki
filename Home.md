@@ -1,1 +1,4 @@
-Welcome to the Polaris-BACKEND wiki!
+# 🌟 읽어주세요 🌟
+---
+- 현재 `production` 으로 배포가 이루어지지 않았습니다. `dev` 에서 먼저 테스트를 해주시고 문제가 없을시 말씀해 주시면 `production` 으로 배포하도록 하겠습니다. 서버 연결은 `production` `url` 로 진행해 주시면 됩니다.
+- 구현된 `api` 는 
