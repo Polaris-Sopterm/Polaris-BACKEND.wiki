@@ -28,6 +28,7 @@ API는 업데이트 할 예정입니다.
 ------
 ### USER
 - [회원가입 API](https://github.com/Polaris-Sopterm/Polaris-BACKEND/wiki/%F0%9F%8C%B7-USER-%F0%9F%8C%B7#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-api)
+- [이메일 중복 API](https://github.com/Polaris-Sopterm/Polaris-BACKEND/wiki/%F0%9F%8C%B7-USER-%F0%9F%8C%B7#%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A4%91%EB%B3%B5-%EC%B2%B4%ED%81%AC-api)
 - [로그인 API](https://github.com/Polaris-Sopterm/Polaris-BACKEND/wiki/%F0%9F%8C%B7-USER-%F0%9F%8C%B7#%EB%A1%9C%EA%B7%B8%EC%9D%B8-api)
 
 ### JOURNEY
