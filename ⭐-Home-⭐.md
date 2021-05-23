@@ -4,6 +4,13 @@
 - `REST-API` 로 구현되었습니다. 필터링 혹은 검색 혹은 원하는 조건의 목록을 가져오고 싶은 경우 목록 API의 `query-string` 을 사용해주시면 됩니다. 
 - 에러 발생시 `api` 사용에 대한 문의가 있으시면 바로 연락주세요.
 
+# 🌹 BASE URL 🌹 
+-----
+## DEV
+`https://polaris-dev-n3c7rawkea-du.a.run.app`
+## PROD
+`https://polaris-main-n3c7rawkea-du.a.run.app`
+
 # 개발 현황
 -------
 - [x] 회원가입 API
@@ -18,4 +25,4 @@
 # API DOCUMENTATIONS
 ------
 ### USER
-[회원가입 API](https://github.com/Polaris-Sopterm/Polaris-BACKEND/wiki/%F0%9F%8C%B7-USER-%F0%9F%8C%B7#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-api)
+- [회원가입 API](https://github.com/Polaris-Sopterm/Polaris-BACKEND/wiki/%F0%9F%8C%B7-USER-%F0%9F%8C%B7#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-api)
