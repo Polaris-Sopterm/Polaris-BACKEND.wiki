@@ -1,1 +1,38 @@
-# USER
+# 목차
+---
+- [회원가입 API `createUser`](#회원가입-api)
+- [로그인 API `emailLogin`](#로그인-api)
+- [로그아웃 API `logout`](#로그아웃-api)
+
+# 회원가입 API
+------
+## Decription
+---
+유저의 회원가입 API 입니다.
+- 이메일 중복 여부를 먼저 확인합니다. 중복시 `HttpBadRequest` 에러가 발생합니다. 
+- 이메일, 비밀번호, 닉네임이 누락된 경우 에러가 발생합니다.
+- 이메일 형식이 올바르지 않을 경우 에러가 발생합니다. 
+## Request
+----
+### EndPoint
+`POST` `/user/v0`
+### Header
+`application/json`
+### Body Parameter
+|parameter|Type|Description|
+|---|---|---|
+|`email`|string|이메일|
+|`password`|string|비밀번호|
+|`nickname`|string|닉네임|
+## Response
+----------
+```json
+{
+  "idx": {integer},
+  "email": {string},
+  "password": {string},
+  "nickname": {string},
+  "createdAt": {string},
+  "updatedAt": {string},
+}
+```
