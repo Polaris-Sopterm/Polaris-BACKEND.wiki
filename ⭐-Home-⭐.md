@@ -24,6 +24,8 @@ API는 업데이트 할 예정입니다.
 - [x] 여정 수정 API
 - [ ] 여정 정보 API
 - [ ] 여정 목록 API 
+- [ ] 날짜별 할 일 생성 API
+- [ ] 여정별 할 일 생성 API
 
 # API DOCUMENTATIONS
 ------
