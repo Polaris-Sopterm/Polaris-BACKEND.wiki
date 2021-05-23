@@ -14,3 +14,7 @@
 - [ ] 여정 수정 API
 - [ ] 여정 정보 API
 - [ ] 여정 목록 API 
+
+# API DOCUMENTATIONS
+------
+- [회원가입 API]()
