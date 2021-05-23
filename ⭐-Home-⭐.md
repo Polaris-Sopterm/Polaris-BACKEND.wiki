@@ -26,3 +26,6 @@
 ------
 ### USER
 - [회원가입 API](https://github.com/Polaris-Sopterm/Polaris-BACKEND/wiki/%F0%9F%8C%B7-USER-%F0%9F%8C%B7#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-api)
+- [로그인 API]
+
+### JOURNEY
