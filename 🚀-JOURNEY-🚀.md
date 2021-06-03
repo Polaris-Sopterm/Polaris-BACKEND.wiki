@@ -1,15 +1,16 @@
 # 목차
 
-- [여정 생성 API `createJourney`](#여정-생성-api)
-- [여정 수정 API `updateJourney`](#여정-수정-api)
+- [여정 생성 API `createJourney`](#1️⃣-여정-생성-api)
+- [여정 수정 API `updateJourney`](#2️⃣-여정-수정-api)
+- [여정 수정 API `getJourneyTitleList`](#3️⃣-여정-제목-목록-api)
 
 <br/><br/><br/>
 
-# 여정 생성 API
+# 1️⃣ 여정 생성 API
 
 ## Decription
 
-여정을 생성합니다. 
+여정을 생성합니다. <br/>
 USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 발생합니다.)
 ## Request
 
@@ -37,7 +38,7 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
 
 <br/><br/><br/>
 
-# 여정 수정 API
+# 2️⃣ 여정 수정 API
 
 ## Decription
 
@@ -68,4 +69,34 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
   "value1": {string(enum)},
   "value2": {string(enum)},
 }
+```
+
+<br/><br/><br/>
+
+# 3️⃣ 여정 제목 목록 API
+
+## Decription
+
+여정 제목 목록을 반환합니다. (날짜별 할 일 생성에서 필요합니다.) <br/>
+USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 발생합니다.)
+## Request
+
+### EndPoint
+`GET` `/journey/v0/title?date`
+- query param인 `date`가 없으면 에러가 발생합니다.
+
+### Header
+
+## Response
+```json
+[ 
+  {
+    "idx": {integer},
+    "title": {string},
+    "year": {integer},
+    "month": {integer},
+    "weekNo": {integer},
+    "userIdx": {integer},
+  },
+]
 ```
