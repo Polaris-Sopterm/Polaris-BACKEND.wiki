@@ -47,7 +47,7 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
 ## Request
 
 ### EndPoint
-`POST` `/journey/v0/:journeyIdx`
+`PATCH` `/journey/v0/:journeyIdx`
 ### Header
 
 ### Body Parameter
