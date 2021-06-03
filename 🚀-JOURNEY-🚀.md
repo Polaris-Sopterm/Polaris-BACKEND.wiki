@@ -32,13 +32,6 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
   "title": {string},
   "value1": {string(enum)},
   "value2": {string(enum)},
-  "year": {unsigned integer},
-  "month": {unsigned integer},
-  "weekNo": {integer},
-  "date": {string(date)},
-  "createdAt": {string(date)},
-  "updatedAt": {string(date)},
-  "userIdx": {integer}
 }
 ```
 
@@ -74,12 +67,5 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
   "title": {string},
   "value1": {string(enum)},
   "value2": {string(enum)},
-  "year": {unsigned integer},
-  "month": {unsigned integer},
-  "weekNo": {unsigned integer},
-  "date": {string(date)},
-  "createdAt": {string(date)},
-  "updatedAt": {string(date)},
-  "userIdx": {integer},
 }
 ```
