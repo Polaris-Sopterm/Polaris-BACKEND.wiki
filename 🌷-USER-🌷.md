@@ -86,3 +86,23 @@
   "refreshToken": {string},
 }
 ```
+
+# 로그아웃 API
+-----
+## Decription
+---
+로그아웃 합니다.
+## Request
+----
+### EndPoint
+`DELETE` `/auth/v0`
+### Header
+
+### Body Parameter
+
+## Response
+----------
+```json
+{
+}
+```
