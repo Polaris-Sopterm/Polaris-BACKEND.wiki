@@ -1,1 +1,50 @@
-TODO
+# 목차
+---
+- [할 일 생성 API `createToDo`](#할-일-생성-api)
+
+# 할 일 생성 API
+------
+## Decription
+---
+- 날짜별 할 일 생성
+- 여정별 할 일 생성 
+> 
+두 가지 기능을 모두 제공합니다.
+> 날짜 별 할 일 생성의 경우 `journeyTitle` 로 `default`(선택안함) 으로 요청이 올 때 해당 주차에 `default` 여정이 있는지 확인하고 없으면 `default` 여정을 생성해줍니다.
+
+## Request
+----
+### EndPoint
+`POST` `/toDo/v0`
+### Header
+`application/json`
+### Body Parameter
+보다 쉽게 이해 할 수 있도록 여정별, 날짜별 나누어 작성하도록 하겠습니다.
+1. 여정별 할 일 생성
+
+|parameter|Type|Description|
+|---|---|---|
+|`title`|string|할 일 제목|
+|`date`|string(Date)|할 일 수행 날짜(이번 주 중 언제 이 일을 해볼까요?)|
+|`journeyIdx`|int|할 일을 생성하려는 여정 idx|
+|`isTop`|boolean|상단 고정 여부|
+
+2. 날짜별 할 일 생성
+journeyTitle은 여정의 여정 제목 목록을 통해 해당 주차의 여정 목록 제목과 idx를 가져올 수 있습니다. 
+|parameter|Type|Description|
+|---|---|---|
+|`title`|string|할 일 제목|
+|`date`|string(Date)|할 일을 생성 하려는 날짜|
+|`journeyTitle`|string(default)|여정 제목.(default(선택안함)인 경우만 사용. 필수 아님)|
+|`journeyIdx`|int|할 일을 생성하려는 여정 idx|
+|`isTop`|boolean|상단 고정 여부|
+
+## Response
+----------
+```json
+{
+  "idx": {integer},
+  "createdAt": {string},
+  "updatedAt": {string},
+}
+```
