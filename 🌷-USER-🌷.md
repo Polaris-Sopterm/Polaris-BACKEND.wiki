@@ -4,6 +4,7 @@
 - [이메일 중복 체크 API `checkEmail`](#이메일-중복-체크-api)
 - [로그인 API `emailLogin`](#로그인-api)
 - [로그아웃 API `logout`](#로그아웃-api)
+- [액세스 토큰 재발급 API `refreshLogin`](#AccessToken-재발급-api)
 
 # 회원가입 API
 ------
@@ -104,5 +105,29 @@
 ----------
 ```json
 {
+}
+```
+
+# AccessToken 재발급 api
+-----
+## Decription
+---
+액세스 토큰을 재발급 받습니다.
+## Request
+----
+### EndPoint
+`PUT` `/auth/v0`
+### Header
+
+### Body Parameter
+|parameter|Type|Description|
+|---|---|---|
+|`refreshToken`|string'|재발급 토큰|
+## Response
+----------
+```json
+{
+  "accessToken": {string(jwt)},
+  "refreshToken": {string},
 }
 ```
