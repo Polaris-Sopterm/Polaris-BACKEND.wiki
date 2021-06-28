@@ -4,6 +4,7 @@
 - [여정별 할 일 목록 API `listToDoByJourneys`](#여정별-할-일-생성-api)
 - [날짜별 할 일 목록 API `listToDoByDate`](#날짜별-할-일-생성-api)
 - [할 일 수정 API `updateToDo`](#할-일-수정-api)
+- [할 일 삭제 API `deleteToDo`](#할-일-삭제-api)
 
 # 할 일 생성 API
 ------
@@ -184,7 +185,8 @@ query parameter이지만 필수로 인자를 전달해주셔야합니다. 인자
 ------
 ## Decription
 ---
-할 일을 수정합니다.
+할 일을 수정합니다. 할 일 완료 체크를 해당 API를 사용하시면 됩니다. 
+`isDone`을 `True`로 주시면 isDone에 완료시각이 저장됩니다.
 
 ## Request
 ----
@@ -199,7 +201,7 @@ query parameter이지만 필수로 인자를 전달해주셔야합니다. 인자
 |`date`|string(date)|할 일 날짜|
 |`journeyIdx`|integer|연결될 여정 idx|
 |`isTop`|boolean|상단 고정 여부|
-|`isDone`|string(date)|할 일 완료 날짜|
+|`isDone`|boolean|할 일 완료 여부|
 
 ## Response
 ----------
@@ -213,5 +215,28 @@ query parameter이지만 필수로 인자를 전달해주셔야합니다. 인자
   "isDone": {string(Date)},
   "date": {string(-월 -일 -요일)},
   "createdAt" {string}
+},
+```
+
+# 할 일 삭제 API
+------
+## Decription
+---
+할 일을 삭제합니다.
+
+## Request
+----
+### EndPoint
+`DELETE` `/toDo/v0/:toDoIdx`
+### Header
+`application/json`
+### Body Parameter
+
+## Response
+----------
+##### 예시
+`204 No Content`
+```json
+{
 },
 ```
