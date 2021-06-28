@@ -3,7 +3,7 @@
 - [할 일 생성 API `createToDo`](#할-일-생성-api)
 - [여정별 할 일 목록 API `listToDoByJourneys`](#여정별-할-일-생성-api)
 - [날짜별 할 일 목록 API `listToDoByDate`](#날짜별-할-일-생성-api)
-- [할 일 수정 API `listToDoByDate`](#할-일-수정-api)
+- [할 일 수정 API `updateToDo`](#할-일-수정-api)
 
 # 할 일 생성 API
 ------
@@ -189,42 +189,29 @@ query parameter이지만 필수로 인자를 전달해주셔야합니다. 인자
 ## Request
 ----
 ### EndPoint
-`PATCH` `/toDo/v0/journey?year=2021&month=6&weekNo=3`
-?이후부터는 예시
+`PATCH` `/toDo/v0/:toDoIdx`
 ### Header
 `application/json`
-### Query Parameter
-query parameter이지만 필수로 인자를 전달해주셔야합니다. 인자를 붙이지 않을 시 전체 목록이 호출됩니다.
+### Body Parameter
 |parameter|Type|Description|
 |---|---|---|
-|`year`|string|년도|
-|`month`|string|월|
-|`weekNo`|string|주차 정보|
+|`title`|string|할 일 제목|
+|`date`|string(date)|할 일 날짜|
+|`journeyIdx`|integer|연결될 여정 idx|
+|`isTop`|boolean|상단 고정 여부|
+|`isDone`|string(date)|할 일 완료 날짜|
 
 ## Response
 ----------
 ##### 예시
-```request``` : `localhost:3000/toDo/v0/date?year=2021&month=6&weekNo=3`
 ```json
 {
-    "6월 14일 월요일": [
-        {
-            "idx": 4,
-            "title": "32432432",
-            "isTop": true,
-            "isDone": null,
-            "date": "6월 14일 월요일",
-            "createdAt": "2021-06-22T02:38:41.743Z"
-        },
-        {
-            "idx": 3,
-            "title": "32432432",
-            "isTop": true,
-            "isDone": null,
-            "date": "6월 14일 월요일",
-            "createdAt": "2021-06-22T02:38:41.134Z"
-        }
-    ], 
-...
-}
+  "idx": {integer},
+  "journeyIdx": {integer},
+  "title": {string},
+  "isTop": {boolean},
+  "isDone": {string(Date)},
+  "date": {string(-월 -일 -요일)},
+  "createdAt" {string}
+},
 ```
