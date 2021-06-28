@@ -1,6 +1,7 @@
 # 목차
 ---
 - [할 일 생성 API `createToDo`](#할-일-생성-api)
+- [여정별 할 일 목록 API `listToDoByJourneys`](#여정별-할-일-생성-api)
 
 # 할 일 생성 API
 ------
