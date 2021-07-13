@@ -1,0 +1,59 @@
+# 목차
+- [홈 배너 조회 API `getHomeBanner`](#홈-배너-조회-api)
+
+<br/><br/><br/>
+
+# 홈 배너 조회 API
+## Decription
+홈 화면의 상단 부분(배너) 관련 API입니다.
+## Request
+
+### EndPoint
+`GET` `/home/v0/banner?{쿼리스트링}`
+### Header
+`application/json`
+### Query Parameter
+쿼리 파라미터 필수적으로 전달 주셔야합니다.
+- `isSkipped`: Boolean (사용자의 회고 건너뛰기 여부)
+## Response
+> Case1: 여정 작성 완료
+```json
+{
+    "case": "journey_complete",
+    "starList": {
+        "도전": 1,
+        "행복": 1,
+        "변화": 1,
+        "성장": 1
+    },
+    "mainText": "오늘 별을 찾으러 떠나볼까요?",
+    "bannerTitle": null,
+    "bannerText": null,
+    "buttonText": null
+}
+```
+---
+> Case2: 여정 작성 미완료
+```json
+{
+    "case": "journey_incomplete",
+    "starList": {},
+    "bannerTitle": "폴라리스와 함께하는 일주일",
+    "bannerText": "다음주의 여정을 세워보고\n이번엔 어떤 별을 찾을지 생각해보세요.",
+    "buttonText": "여정 세우기"
+}
+```
+---
+> Case3: 회고 유도
+```json
+{
+    "case": "retrospect",
+    "starList": {},
+    "mainText": "7월 2째주\n어떤 별을 찾았는지 확인해보세요!",
+    "bannerTitle": "여정을 돌아볼 시간이에요.",
+    "bannerText": "이번주의 여정을 돌아보면서\n어떤 일주일을 보냈는지 되돌아보세요.",
+    "buttonText": "여정 돌아보기"
+}
+```
+
+<br/><br/><br/>
