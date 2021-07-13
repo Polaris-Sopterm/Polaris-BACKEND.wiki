@@ -122,6 +122,7 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
 ### Header
 
 ## Response
+- 여정이 없는 경우, idx는 null이며 value1과 value2는 랜덤 가치를 반환합니다.
 ```json
 {
     "weekList": [
