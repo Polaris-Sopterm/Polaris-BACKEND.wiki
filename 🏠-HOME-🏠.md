@@ -14,7 +14,7 @@
 `application/json`
 ### Query Parameter
 쿼리 파라미터 필수적으로 전달 주셔야합니다.
-- `isSkipped`: Boolean (사용자의 회고 건너뛰기 여부)
+- `isSkipped`: Boolean(true/false) (사용자의 회고 건너뛰기 여부)
 ## Response
 > Case1: 여정 작성 완료
 ```json
