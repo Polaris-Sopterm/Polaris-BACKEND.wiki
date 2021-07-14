@@ -9,11 +9,10 @@
 ## Request
 
 ### EndPoint
-`GET` `/home/v0/banner?{쿼리스트링}`
+`GET` `/home/v0/banner/:isSkipped`
 ### Header
 `application/json`
-### Query Parameter
-쿼리 파라미터 필수적으로 전달 주셔야합니다.
+### Path Variable
 - `isSkipped`: Boolean(true/false) (사용자의 회고 건너뛰기 여부)
 ## Response
 > Case1: 여정 작성 완료
