@@ -110,7 +110,6 @@
 ### Header
 `application/json`
 ### Path Parameter
-쿼리 파라미터 필수적으로 전달 주셔야합니다.
 |parameter|Type|Description|
 |---|---|---|
 |`year`|string|조회하려는 년도|
