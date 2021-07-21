@@ -1,7 +1,9 @@
 # 목차
 ---
 - [회고 주차 가치 목록 API `listValues`](#회고-주차-가치-목록-api)
-- [회고 생성 API `createRetrospext`
+- [회고 생성 API `createRetrospect`](#회고-생성-api)
+- [특정 주차 회고 조회 API `getRetrospect`](#특정-주차-회고-조회-api)
+
 
 # 회고 주차 가치 목록 API
 ------
@@ -26,4 +28,100 @@
 리스트 형태로 응답이 반환됩니다.
 ```json
 ['건강' , .., ]
+```
+
+# 회고 생성 API
+----
+## Decription
+---
+특정 주차의 회고 레포트를 만드는 API입니다.
+## Request
+----
+### EndPoint
+`POST` `/restrospect/v0`
+### Header
+`application/json`
+### Body Parameter
+쿼리 파라미터 필수적으로 전달 주셔야합니다.
+|parameter|Type|Description|
+|---|---|---|
+|`year`|string|회고를 생성하려는 년도|
+|`month`|string|회고를 생성하려는 달|
+|`weekNo`|string|회고를 생성하려는 주차 정보|
+|`value`|object|회고생성 정보 모두(아래애 `value` 형식 있습니다.)|
+|`record1`|string|회고 5단계 감정 느낀 이유1|
+|`record2`|string|회고 5단계 감정 느낀 이유2(null가능)|
+|`record3`|string|회고 5단계 감정 느낀 이유3(null가능)|
+
+`value` 는 다음과 같은 형식으로 보내주셔야합니다.
+```json
+{
+  "y": {array(enum)}, // 회고 2단계 가장 가까이 닿은 별
+  "n": {array(enum)}, // 회고 2단계 와닿지 않은 별
+  "health":{integer(1~5)}, // 3-1단계
+  "happy": {integer(1~5)}, // 3-2단계
+  "challenge": {integer(1~5)}, // 3-3단계
+  "moderation": {interger(1~5)}, // 3-4단계
+  "emoticon": {array(enum)}, //4단계
+  "need": {array(enum)} // 6단계
+}
+```
+
+##### 별 (가치)의 enum: 
+  - HAPPINESS: '행복',
+  - CONTROL: '절제',
+  - GRATITUDE: '감사',
+  - REST: '휴식',
+  - GROWTH: '성장',
+  - CHANGE: '변화',
+  - HEALTH: '건강',
+  - OVERCOME: '극복',
+  - CHALLENGE: '도전',
+
+##### emoticon의 enum:
+  - COMFORTABLE: '편안',
+  - INCONVENIENCE: '불편',
+  - EXPECTATION: '기대',
+  - FRUSTRATED: '답답',
+  - EASY: '무난',
+  - JOY: '기쁨',
+  - ANGRY: '화남',
+  - REGRETFUL: '아쉬운',
+  - SATISFACTION: '만족',
+
+## Response
+----------
+`200`
+```json
+{
+  "id":
+}
+```
+
+# 회고 조회 API
+----
+## Decription
+---
+특정 주차의 회고 정보를 조회하는 API 입니다.
+## Request
+----
+### EndPoint
+`GET` `/restrospect/v0`
+### Header
+`application/json`
+### Path Parameter
+쿼리 파라미터 필수적으로 전달 주셔야합니다.
+|parameter|Type|Description|
+|---|---|---|
+|`year`|string|조회하려는 년도|
+|`month`|string|조회하려는 달|
+|`weekNo`|string|조회하려는 주차 정보|
+
+## Response
+----------
+`200`
+```json
+{
+  "id":
+}
 ```
