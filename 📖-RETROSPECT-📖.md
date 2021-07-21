@@ -106,7 +106,7 @@
 ## Request
 ----
 ### EndPoint
-`GET` `/restrospect/v0`
+`GET` `/restrospect/v0/:year/:month/:weekNo`
 ### Header
 `application/json`
 ### Path Parameter
