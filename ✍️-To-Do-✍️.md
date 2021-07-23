@@ -156,28 +156,53 @@ query parameter이지만 필수로 인자를 전달해주셔야합니다. 인자
 ## Response
 ----------
 ##### 예시
-```request``` : `localhost:3000/toDo/v0/date?year=2021&month=6&weekNo=3`
+```request``` : `localhost:3000/toDo/v0/date?year=2021&month=7&weekNo=4`
 ```json
 {
-    "6월 14일 월요일": [
+    "data": [
         {
-            "idx": 4,
-            "title": "32432432",
-            "isTop": true,
-            "isDone": null,
-            "date": "6월 14일 월요일",
-            "createdAt": "2021-06-22T02:38:41.743Z"
+            "day": "7월 20일 화요일",
+            "todoList": [
+                {
+                    "idx": 4,
+                    "title": "aaada",
+                    "isTop": false,
+                    "isDone": null,
+                    "date": "7월 20일 화요일",
+                    "createdAt": "2021-07-22T09:57:05.961Z"
+                }
+            ]
         },
         {
-            "idx": 3,
-            "title": "32432432",
-            "isTop": true,
-            "isDone": null,
-            "date": "6월 14일 월요일",
-            "createdAt": "2021-06-22T02:38:41.134Z"
+            "day": "7월 21일 수요일",
+            "todoList": [
+                {
+                    "idx": 1,
+                    "title": "aaa",
+                    "isTop": false,
+                    "isDone": null,
+                    "date": "7월 21일 수요일",
+                    "createdAt": "2021-07-22T06:00:49.889Z"
+                },
+                {
+                    "idx": 2,
+                    "title": "aada",
+                    "isTop": false,
+                    "isDone": null,
+                    "date": "7월 21일 수요일",
+                    "createdAt": "2021-07-22T06:52:29.854Z"
+                },
+                {
+                    "idx": 3,
+                    "title": "aaada",
+                    "isTop": false,
+                    "isDone": null,
+                    "date": "7월 21일 수요일",
+                    "createdAt": "2021-07-22T06:53:05.945Z"
+                }
+            ]
         }
-    ], 
-...
+    ]
 }
 ```
 
