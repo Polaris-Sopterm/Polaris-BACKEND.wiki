@@ -1,8 +1,8 @@
 # 목차
 ---
 - [할 일 생성 API `createToDo`](#할-일-생성-api)
-- [여정별 할 일 목록 API `listToDoByJourneys`](#여정별-할-일-생성-api)
-- [날짜별 할 일 목록 API `listToDoByDate`](#날짜별-할-일-생성-api)
+- [여정별 할 일 목록 API `listToDoByJourneys`](#여정별-할-일-목록-api)
+- [날짜별 할 일 목록 API `listToDoByDate`](#날짜별-할-일-목록-api)
 - [할 일 수정 API `updateToDo`](#할-일-수정-api)
 - [할 일 삭제 API `deleteToDo`](#할-일-삭제-api)
 
