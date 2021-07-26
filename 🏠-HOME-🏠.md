@@ -19,12 +19,12 @@
 ```json
 {
     "case": "journey_complete",
-    "starList": {
-        "도전": 1,
-        "행복": 1,
-        "변화": 1,
-        "성장": 1
-    },
+    "starList": [
+        {
+            "name": "도전",
+            "level": 1
+        }
+    ],
     "mainText": "오늘 별을 찾으러 떠나볼까요?",
     "bannerTitle": null,
     "bannerText": null,
