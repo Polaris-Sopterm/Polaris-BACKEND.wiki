@@ -36,7 +36,7 @@
 ```json
 {
     "case": "journey_incomplete",
-    "starList": {},
+    "starList": [],
     "bannerTitle": "폴라리스와 함께하는 일주일",
     "bannerText": "다음주의 여정을 세워보고\n이번엔 어떤 별을 찾을지 생각해보세요.",
     "buttonText": "여정 세우기"
@@ -47,7 +47,7 @@
 ```json
 {
     "case": "retrospect",
-    "starList": {},
+    "starList": [],
     "mainText": "7월 2째주\n어떤 별을 찾았는지 확인해보세요!",
     "bannerTitle": "여정을 돌아볼 시간이에요.",
     "bannerText": "이번주의 여정을 돌아보면서\n어떤 일주일을 보냈는지 되돌아보세요.",
