@@ -36,6 +36,7 @@
 2. 날짜별 할 일 생성
 
 journeyTitle은 여정의 여정 제목 목록을 통해 해당 주차의 여정 목록 제목과 idx를 가져올 수 있습니다.
+만약 선택안함이면 title에 default, journeyIdx에 null 이면 됩니다.
  
 |parameter|Type|Description|
 |---|---|---|
