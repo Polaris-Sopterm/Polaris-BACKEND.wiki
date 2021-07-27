@@ -4,6 +4,7 @@
 - [여정 수정 API `updateJourney`](#2️⃣-여정-수정-api)
 - [여정 제목 목록 조회 API `getJourneyTitleList`](#3️⃣-여정-제목-목록-조회-api)
 - [여정 목록 조회 API `getJourneyList`](#4️⃣-여정-목록-조회-api)
+- [여정 삭제 API `deleteJourney`](#5️⃣-여정-삭제-api)
 
 <br/><br/><br/>
 
@@ -153,5 +154,27 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
             ]
         },
     ]
+}
+```
+<br/><br/><br/>
+
+# 5️⃣ 여정 삭제 API
+
+## Decription
+
+여정을 삭제합니다. (날짜별 할 일 생성에서 필요합니다.) <br/>
+USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 발생합니다.)
+## Requesthttps://github.com/Polaris-Sopterm/Polaris-BACKEND/wiki/_new
+
+### EndPoint
+`DELETE` `/journey/v0/:journeyIdx`
+
+### Header
+
+## Response
+##### 예시
+`204 No Content`
+```json
+{
 }
 ```
