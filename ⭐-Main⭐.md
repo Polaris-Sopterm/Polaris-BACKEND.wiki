@@ -9,7 +9,7 @@
 ## DEV
 `https://polaris-dev-n3c7rawkea-du.a.run.app`
 ## PROD
-`https://polaris-main-n3c7rawkea-du.a.run.app`
+`https://polaris-main-0722-n3c7rawkea-du.a.run.app`
 
 # 개발 현황
 -------
