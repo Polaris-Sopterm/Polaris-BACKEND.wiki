@@ -19,6 +19,7 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
 ### EndPoint
 `POST` `/journey/v0`
 ### Header
+`application/json`
 
 ### Body Parameter
 |parameter|Type|Description|
@@ -53,6 +54,7 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
 ### EndPoint
 `PATCH` `/journey/v0/:journeyIdx`
 ### Header
+`application/json`
 
 ### Body Parameter
 |parameter|Type|Description|
@@ -90,6 +92,7 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
 - query param인 `date`가 없으면 에러가 발생합니다.
 
 ### Header
+`application/json`
 
 ## Response
 ```json
@@ -164,12 +167,13 @@ USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 �
 
 여정을 삭제합니다. (날짜별 할 일 생성에서 필요합니다.) <br/>
 USER 권한이 필요합니다. (로그인한 상태가 아니라면 에러가 발생합니다.)
-## Requesthttps://github.com/Polaris-Sopterm/Polaris-BACKEND/wiki/_new
+## Request
 
 ### EndPoint
 `DELETE` `/journey/v0/:journeyIdx`
 
 ### Header
+`application/json`
 
 ## Response
 ##### 예시
