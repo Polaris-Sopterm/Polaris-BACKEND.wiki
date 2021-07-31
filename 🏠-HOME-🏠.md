@@ -37,6 +37,7 @@
 {
     "case": "journey_incomplete",
     "starList": [],
+    "mainText": "여정을 세우고\n더 보람찬 일주일을 보내보세요.",
     "bannerTitle": "폴라리스와 함께하는 일주일",
     "bannerText": "다음주의 여정을 세워보고\n이번엔 어떤 별을 찾을지 생각해보세요.",
     "buttonText": "여정 세우기"
