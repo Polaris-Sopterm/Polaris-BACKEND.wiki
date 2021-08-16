@@ -261,8 +261,9 @@ query parameter이지만 필수로 인자를 전달해주셔야합니다. 인자
 ## Response
 ----------
 ##### 예시
-`204 No Content`
+`200`
 ```json
 {
+  "isSuccess": true
 },
 ```
