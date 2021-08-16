@@ -103,9 +103,11 @@
 
 ## Response
 ----------
+`200`
 ```json
 {
-}
+  "isSuccess": true
+},
 ```
 
 # AccessToken 재발급 api
