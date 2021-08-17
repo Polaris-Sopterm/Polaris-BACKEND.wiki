@@ -3,6 +3,7 @@
 - [회원가입 API `createUser`](#회원가입-api)
 - [이메일 중복 체크 API `checkEmail`](#이메일-중복-체크-api)
 - [로그인 API `emailLogin`](#로그인-api)
+- [회원탈퇴 API `emailLogin`](#회원탈퇴-api)
 - [로그아웃 API `logout`](#로그아웃-api)
 - [액세스 토큰 재발급 API `refreshLogin`](#AccessToken-재발급-api)
 
