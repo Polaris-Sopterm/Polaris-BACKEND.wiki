@@ -88,6 +88,25 @@
 }
 ```
 
+# 회원탈퇴 API
+------
+## Decription
+---
+유저 회원탈퇴 API 입니다.
+## Request
+----
+### EndPoint
+`DELETE` `/user/v0`
+### Header
+`application/json` `token`: `Bearer `
+## Response
+----------
+```json
+{
+  "isSuccess": true,
+}
+```
+
 # 로그아웃 API
 -----
 ## Decription
