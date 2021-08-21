@@ -42,8 +42,7 @@ journeyTitle은 여정의 여정 제목 목록을 통해 해당 주차의 여정
 |---|---|---|
 |`title`|string|할 일 제목|
 |`date`|string(Date)|할 일을 생성 하려는 날짜|
-|`journeyTitle`|string(default)|여정 제목.(default(선택안함)인 경우만 사용. 필수 아님)|
-|`journeyIdx`|int|할 일을 생성하려는 여정 idx|
+|`journeyIdx`|int|할 일을 생성하려는 여정 idx/ 기본 여정(default)인 경우는 null 값으로 전달|
 |`isTop`|boolean|상단 고정 여부|
 
 ## Response
