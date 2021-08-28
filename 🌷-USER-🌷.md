@@ -50,7 +50,7 @@
 ### EndPoint
 `PATCH` `/user/v0/me`
 ### Header
-`application/json`
+`application/json`, `Authorization Baerer`
 ### Body Parameter
 |parameter|Type|Description|
 |---|---|---|
