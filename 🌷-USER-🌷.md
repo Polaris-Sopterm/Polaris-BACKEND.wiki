@@ -1,6 +1,7 @@
 # 목차
 ---
 - [회원가입 API `createUser`](#회원가입-api)
+- [사용자 수정 API `updateUser`](#사용자-수정-api)
 - [이메일 중복 체크 API `checkEmail`](#이메일-중복-체크-api)
 - [로그인 API `emailLogin`](#로그인-api)
 - [회원탈퇴 API `emailLogin`](#회원탈퇴-api)
@@ -25,6 +26,34 @@
 |---|---|---|
 |`email`|string|이메일|
 |`password`|string|비밀번호|
+|`nickname`|string|닉네임|
+## Response
+----------
+```json
+{
+  "idx": {integer},
+  "email": {string},
+  "password": {string},
+  "nickname": {string},
+  "createdAt": {string},
+  "updatedAt": {string},
+}
+```
+
+# 사용자 수정 API
+------
+## Decription
+---
+유저의 닉네임을 변경할 수 있습니다
+## Request
+----
+### EndPoint
+`PATCH` `/user/v0/me`
+### Header
+`application/json`
+### Body Parameter
+|parameter|Type|Description|
+|---|---|---|
 |`nickname`|string|닉네임|
 ## Response
 ----------
