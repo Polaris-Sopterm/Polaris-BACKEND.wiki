@@ -44,7 +44,7 @@
 ## Request
 ----
 ### EndPoint
-`POST` `/restrospect/v0`
+`POST` `/retrospect/v0`
 ### Header
 `application/json`
 ### Body Parameter
