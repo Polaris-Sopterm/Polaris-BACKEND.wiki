@@ -54,7 +54,7 @@
 |`month`|string|회고를 생성하려는 달|
 |`weekNo`|string|회고를 생성하려는 주차 정보|
 |`value`|object|회고생성 정보 모두(아래애 `value` 형식 있습니다.)|
-|`record1`|string|회고 5단계 감정 느낀 이유1|
+|`record1`|string|회고 5단계 감정 느낀 이유1(null가능)|
 |`record2`|string|회고 5단계 감정 느낀 이유2(null가능)|
 |`record3`|string|회고 5단계 감정 느낀 이유3(null가능)|
 
