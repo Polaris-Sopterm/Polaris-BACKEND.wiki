@@ -111,7 +111,7 @@
 ## Request
 ----
 ### EndPoint
-`GET` `/restrospect/v0/:year/:month/:weekNo`
+`GET` `/restrospect/v0?year=${year}&month=${month}&weekNo=${weekNo}`
 ### Header
 `application/json`
 ### Path Parameter
@@ -126,6 +126,33 @@
 `200`
 ```json
 {
-  "id":
+    "value": {
+        "y": [
+            "행복"
+        ],
+        "n": [
+            "건강"
+        ],
+        "health": 2,
+        "happy": 1,
+        "challenge": 2,
+        "moderation": 3,
+        "emoticon": [
+            "편안"
+        ],
+        "need": [
+            "건강"
+        ]
+    },
+    "idx": 6,
+    "record1": null,
+    "record2": null,
+    "record3": null,
+    "year": 2022,
+    "month": 1,
+    "weekNo": 4,
+    "createdAt": "2022-01-28T12:00:27.560Z",
+    "updatedAt": "2022-01-28T12:00:27.560Z",
+    "userIdx": 20
 }
 ```
