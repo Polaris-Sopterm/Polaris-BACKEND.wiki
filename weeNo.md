@@ -1,1 +1,27 @@
-# WeekNo
+# 목차
+---
+- [주차 정보 API `getWeekNo`](#주차-정보-api)
+
+# 주차 정보 api
+------
+## Decription
+---
+`date`로 해당 날짜의 weekNo를 가져옵니다.
+## Request
+----
+### EndPoint
+`GET` `/weekNo/v0/:date`
+### Header
+`application/json`
+### Path Parameter
+|parameter|Type|Description|
+|---|---|---|
+|`date`|string|날짜(2020-02-12)|
+
+## Response
+----------
+```json
+{
+  "weekNo": {integer},
+}
+```
