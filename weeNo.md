@@ -8,6 +8,7 @@
 ## Decription
 ---
 `date`로 해당 날짜의 weekNo를 가져옵니다.
+따로 사용자 인증 필요 없습니다.
 ## Request
 ----
 ### EndPoint
@@ -32,6 +33,7 @@
 ## Decription
 ---
 `year`,`month`로 해당 달의 마지막 weekNo를 가져옵니다.
+따로 사용자 인증 필요 없습니다.
 ## Request
 ----
 ### EndPoint
