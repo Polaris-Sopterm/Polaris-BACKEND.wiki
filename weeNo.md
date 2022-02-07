@@ -25,3 +25,28 @@
   "weekNo": {integer},
 }
 ```
+
+# 달 마지막 주차 정보 api
+------
+## Decription
+---
+`year`,`month`로 해당 달의 마지막 weekNo를 가져옵니다.
+## Request
+----
+### EndPoint
+`POST` `/weekNo/v0/lastWeekOfMonth`
+### Header
+`application/json`
+### Path Parameter
+|parameter|Type|Description|
+|---|---|---|
+|`year`|number|년도|
+|`month`|number|달|
+
+## Response
+----------
+```json
+{
+  "weekNo": {integer},
+}
+```
