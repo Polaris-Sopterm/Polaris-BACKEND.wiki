@@ -35,7 +35,8 @@ query parameter이지만 필수로 인자를 전달해주셔야합니다.
     "case": "journey_complete",
     "starList": [
         {
-            "empty": 0
+            "name": "empty",
+            "level": 0
         }
     ],
     "mainText": "이 주에는\n생성된 여정이 없어요.",
