@@ -156,3 +156,30 @@
     "userIdx": 20
 }
 ```
+
+# 회고 스킵 API
+----
+## Decription
+---
+특정 주차의 회고를 스킵하는 API 입니다.
+해당 API는 요청한 년, 월, 주차의 기본여정의 row에 회고 스킵여부를 저장합니다.
+회고 스킵 여부를 결정할 시 그 주차의 기본 여정을 확인하면 됩니다.
+## Request
+----
+### EndPoint
+`PATCH` `/restrospect/v0/skip`
+### Header
+`application/json`
+### BODY Parameter
+|parameter|Type|Description|
+|---|---|---|
+|`year`|number|변경하려는 년도|
+|`month`|number|변경하려는 달|
+|`weekNo`|number|변경하려는 주차 정보|
+
+## Response
+----------
+`201`
+```json
+??
+```
