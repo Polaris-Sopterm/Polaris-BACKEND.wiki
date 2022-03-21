@@ -3,6 +3,7 @@
 - [회고 주차 가치 목록 API `listValues`](#회고-주차-가치-목록-api)
 - [회고 생성 API `createRetrospect`](#회고-생성-api)
 - [특정 주차 회고 조회 API `getRetrospect`](#특정-주차-회고-조회-api)
+- [회고 스킵 API `skipRetrospect`](#회고-스킵-api)
 
 
 # 회고 주차 가치 목록 API
@@ -181,5 +182,23 @@
 ----------
 `201`
 ```json
-??
+{
+    "isRetrospectSkipped": true
+}
+```
+---------
+| body에 year, month, weekNo 중 하나라도 없는 경우
+```json
+{
+    "code": 24,
+    "message": "주차 정보가 없습니다."
+}
+```
+---------
+| 해당 주차의 여정이 없는 경우
+```json
+{
+    "code": 12,
+    "message": "해당 여정이 존재하지 않습니다."
+}
 ```
